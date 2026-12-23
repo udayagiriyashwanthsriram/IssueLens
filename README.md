@@ -87,3 +87,6 @@ python -m unittest discover -s tests -v
 ## Privacy and production notes
 
 IssueLens stores issue descriptions locally in SQLite. Do not enter secrets, credentials, personal data or confidential customer information. For a production deployment, add authentication, role-based permissions, CSRF protections where applicable, database backups, stronger audit controls and a formal review process for automated suggestions.
+## Dashboard Preview
+
+![IssueLens Dashboard](docs/screenshots/overview.png)
