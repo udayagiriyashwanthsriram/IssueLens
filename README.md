@@ -90,3 +90,22 @@ IssueLens stores issue descriptions locally in SQLite. Do not enter secrets, cre
 ## Dashboard Preview
 
 ![IssueLens Dashboard](docs/screenshots/overview.png)
+
+<!-- ISSUELENS_SCREENSHOTS_START -->
+## Screenshots
+
+The screenshots below are captured from the running IssueLens application.
+
+<p align="center">
+  <img src="docs/screenshots/overview.png" alt="IssueLens overview dashboard" width="49%" />
+  <img src="docs/screenshots/issue-register.png" alt="IssueLens issue register" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/intake-classifier.png" alt="IssueLens intake classifier" width="49%" />
+  <img src="docs/screenshots/similarity-scan.png" alt="IssueLens similarity scan" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/human-review-queue.png" alt="IssueLens human review queue" width="49%" />
+  <img src="docs/screenshots/issue-inspector.png" alt="IssueLens issue inspector" width="49%" />
+</p>
+<!-- ISSUELENS_SCREENSHOTS_END -->
